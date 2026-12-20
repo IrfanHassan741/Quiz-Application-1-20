@@ -466,7 +466,7 @@ mess.innerHTML=" Good!"
         }else if(value>=50){
 mess.innerHTML=" Average!"
 }else{
-    mess.innerHTML=" Your Failed!"
+    mess.innerHTML=" You are Failed!"
         }
         
         
