@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="shortcut icon" href="./newLogo.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="start()">
+ <header class="contioner" id="quizCard">
+
+
+<div class="head">
+    <h1>Quiz App</h1>
+</div>
+<div class="body">
+
+    <h1 id="question"></h1>
+    <ul id="options">
+       
+    </ul>
+</div>
+<div class="footer">
+    <p id="Scor"></p>
+    <button onclick="next()" id="next" disabled>Next</button>
+</div>
+
+
+ </header>
+
+
+
+<div class="result-card" id="result">
+
+    <div class="result-header">
+        <h1>🎉 Quiz Completed!</h1>
+        <p>Here is your Quiz Result</p>
+    </div>
+
+    <div class="percentage">
+        <h1 id="percentage">0</h1>
+        <p>Your Percentage</p>
+    </div>
+
+    <div class="result-details">
+
+        <div class="result-box">
+            <h2 id="total"></h2>
+            <p>Total Questions</p>
+        </div>
+
+        <div class="result-box">
+            <h2 id="correct">0</h2>
+            <p>Correct Answers</p>
+        </div>
+
+        <div class="result-box">
+            <h2 id="wrong">0</h2>
+            <p>Wrong Answers</p>
+        </div>
+
+        <div class="result-box">
+            <h2 id="score"></h2>
+            <p>Total Score</p>
+        </div>
+
+    </div>
+
+    <h2 class="final-message" id="message">
+        <!-- Excellent Work! -->
+    </h2>
+
+    <button onclick="location.reload()">Try Again</button>
+
+</div>
+
+ </header>
+
+
+
+    
+</body>
+<script src="./app.js"></script>
+</html>
