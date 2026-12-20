@@ -3,9 +3,9 @@ var quizQuestions = [
   {
     id: 1,
     subject: "Mathematics",
-    question: "What is 10 + 5?",
-    options: ["10", "15", "20", "25"],
-    correctAnswer: "15"
+    question: "What is 10 + 25?",
+    options: ["10", "15", "35", "25"],
+    correctAnswer: "35"
   },
   {
     id: 2,
