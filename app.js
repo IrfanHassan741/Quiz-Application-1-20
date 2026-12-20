@@ -144,222 +144,222 @@ var quizQuestions = [
     options: ["Venus", "Mars", "Jupiter", "Saturn"],
     correctAnswer: "Mars"
   },
-  {
-    id: 21,
-    subject: "Science",
-    question: "Which vitamin is produced by sunlight on human skin?",
-    options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
-    correctAnswer: "Vitamin D"
-  },
-  {
-    id: 22,
-    subject: "Science",
-    question: "How many bones are in the adult human body?",
-    options: ["196", "206", "216", "226"],
-    correctAnswer: "206"
-  },
-  {
-    id: 23,
-    subject: "Science",
-    question: "Which gas do plants absorb during photosynthesis?",
-    options: ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
-    correctAnswer: "Carbon Dioxide"
-  },
-  {
-    id: 24,
-    subject: "Science",
-    question: "What is the largest organ of the human body?",
-    options: ["Liver", "Heart", "Skin", "Brain"],
-    correctAnswer: "Skin"
-  },
-  {
-    id: 25,
-    subject: "Science",
-    question: "Which blood group is known as the universal donor?",
-    options: ["A+", "B+", "AB+", "O-"],
-    correctAnswer: "O-"
-  },
-  {
-    id: 26,
-    subject: "Science",
-    question: "What is the hardest natural substance on Earth?",
-    options: ["Gold", "Iron", "Diamond", "Quartz"],
-    correctAnswer: "Diamond"
-  },
-  {
-    id: 27,
-    subject: "Science",
-    question: "Which planet is the largest in our solar system?",
-    options: ["Earth", "Saturn", "Jupiter", "Uranus"],
-    correctAnswer: "Jupiter"
-  },
+  // {
+  //   id: 21,
+  //   subject: "Science",
+  //   question: "Which vitamin is produced by sunlight on human skin?",
+  //   options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+  //   correctAnswer: "Vitamin D"
+  // },
+  // {
+  //   id: 22,
+  //   subject: "Science",
+  //   question: "How many bones are in the adult human body?",
+  //   options: ["196", "206", "216", "226"],
+  //   correctAnswer: "206"
+  // },
+  // {
+  //   id: 23,
+  //   subject: "Science",
+  //   question: "Which gas do plants absorb during photosynthesis?",
+  //   options: ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+  //   correctAnswer: "Carbon Dioxide"
+  // },
+  // {
+  //   id: 24,
+  //   subject: "Science",
+  //   question: "What is the largest organ of the human body?",
+  //   options: ["Liver", "Heart", "Skin", "Brain"],
+  //   correctAnswer: "Skin"
+  // },
+  // {
+  //   id: 25,
+  //   subject: "Science",
+  //   question: "Which blood group is known as the universal donor?",
+  //   options: ["A+", "B+", "AB+", "O-"],
+  //   correctAnswer: "O-"
+  // },
+  // {
+  //   id: 26,
+  //   subject: "Science",
+  //   question: "What is the hardest natural substance on Earth?",
+  //   options: ["Gold", "Iron", "Diamond", "Quartz"],
+  //   correctAnswer: "Diamond"
+  // },
+  // {
+  //   id: 27,
+  //   subject: "Science",
+  //   question: "Which planet is the largest in our solar system?",
+  //   options: ["Earth", "Saturn", "Jupiter", "Uranus"],
+  //   correctAnswer: "Jupiter"
+  // },
 
-  // --- CHEMISTRY (28-36) ---
-  {
-    id: 28,
-    subject: "Chemistry",
-    question: "What is the chemical formula of Water?",
-    options: ["O2", "CO2", "H2O", "NaCl"],
-    correctAnswer: "H2O"
-  },
-  {
-    id: 29,
-    subject: "Chemistry",
-    question: "What is the chemical symbol for Gold?",
-    options: ["Go", "Gd", "Au", "Ag"],
-    correctAnswer: "Au"
-  },
-  {
-    id: 30,
-    subject: "Chemistry",
-    question: "What is the pH value of pure water?",
-    options: ["5", "7", "9", "14"],
-    correctAnswer: "7"
-  },
-  {
-    id: 31,
-    subject: "Chemistry",
-    question: "Which gas is most abundant in Earth's atmosphere?",
-    options: ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
-    correctAnswer: "Nitrogen"
-  },
-  {
-    id: 32,
-    subject: "Chemistry",
-    question: "What is the atomic number of Carbon?",
-    options: ["4", "6", "8", "12"],
-    correctAnswer: "6"
-  },
-  {
-    id: 33,
-    subject: "Chemistry",
-    question: "What is the common name for Sodium Chloride (NaCl)?",
-    options: ["Baking Soda", "Table Salt", "Vinegar", "Bleach"],
-    correctAnswer: "Table Salt"
-  },
-  {
-    id: 34,
-    subject: "Chemistry",
-    question: "Which metal is liquid at room temperature?",
-    options: ["Iron", "Mercury", "Copper", "Aluminum"],
-    correctAnswer: "Mercury"
-  },
-  {
-    id: 35,
-    subject: "Chemistry",
-    question: "What is the chemical formula for Methane?",
-    options: ["CH4", "C2H6", "CO2", "NH3"],
-    correctAnswer: "CH4"
-  },
-  {
-    id: 36,
-    subject: "Chemistry",
-    question: "Which subatomic particle carries a negative charge?",
-    options: ["Proton", "Neutron", "Electron", "Nucleus"],
-    correctAnswer: "Electron"
-  },
+  // // --- CHEMISTRY (28-36) ---
+  // {
+  //   id: 28,
+  //   subject: "Chemistry",
+  //   question: "What is the chemical formula of Water?",
+  //   options: ["O2", "CO2", "H2O", "NaCl"],
+  //   correctAnswer: "H2O"
+  // },
+  // {
+  //   id: 29,
+  //   subject: "Chemistry",
+  //   question: "What is the chemical symbol for Gold?",
+  //   options: ["Go", "Gd", "Au", "Ag"],
+  //   correctAnswer: "Au"
+  // },
+  // {
+  //   id: 30,
+  //   subject: "Chemistry",
+  //   question: "What is the pH value of pure water?",
+  //   options: ["5", "7", "9", "14"],
+  //   correctAnswer: "7"
+  // },
+  // {
+  //   id: 31,
+  //   subject: "Chemistry",
+  //   question: "Which gas is most abundant in Earth's atmosphere?",
+  //   options: ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
+  //   correctAnswer: "Nitrogen"
+  // },
+  // {
+  //   id: 32,
+  //   subject: "Chemistry",
+  //   question: "What is the atomic number of Carbon?",
+  //   options: ["4", "6", "8", "12"],
+  //   correctAnswer: "6"
+  // },
+  // {
+  //   id: 33,
+  //   subject: "Chemistry",
+  //   question: "What is the common name for Sodium Chloride (NaCl)?",
+  //   options: ["Baking Soda", "Table Salt", "Vinegar", "Bleach"],
+  //   correctAnswer: "Table Salt"
+  // },
+  // {
+  //   id: 34,
+  //   subject: "Chemistry",
+  //   question: "Which metal is liquid at room temperature?",
+  //   options: ["Iron", "Mercury", "Copper", "Aluminum"],
+  //   correctAnswer: "Mercury"
+  // },
+  // {
+  //   id: 35,
+  //   subject: "Chemistry",
+  //   question: "What is the chemical formula for Methane?",
+  //   options: ["CH4", "C2H6", "CO2", "NH3"],
+  //   correctAnswer: "CH4"
+  // },
+  // {
+  //   id: 36,
+  //   subject: "Chemistry",
+  //   question: "Which subatomic particle carries a negative charge?",
+  //   options: ["Proton", "Neutron", "Electron", "Nucleus"],
+  //   correctAnswer: "Electron"
+  // },
 
-  // --- S.ST / SOCIAL STUDIES (37-45) ---
-  {
-    id: 37,
-    subject: "S.st",
-    question: "How many continents are there in the world?",
-    options: ["5", "6", "7", "8"],
-    correctAnswer: "7"
-  },
-  {
-    id: 38,
-    subject: "S.st",
-    question: "Which is the largest ocean on Earth?",
-    options: ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
-    correctAnswer: "Pacific Ocean"
-  },
-  {
-    id: 39,
-    subject: "S.st",
-    question: "Which is the longest river in the world?",
-    options: ["Amazon River", "Nile River", "Indus River", "Yangtze River"],
-    correctAnswer: "Nile River"
-  },
-  {
-    id: 40,
-    subject: "S.st",
-    question: "Which is the largest desert in the world?",
-    options: ["Gobi Desert", "Sahara Desert", "Thar Desert", "Arabian Desert"],
-    correctAnswer: "Sahara Desert"
-  },
-  {
-    id: 41,
-    subject: "S.st",
-    question: "What is the imaginary line dividing Earth into Northern and Southern Hemispheres?",
-    options: ["Prime Meridian", "Tropic of Cancer", "Equator", "Arctic Circle"],
-    correctAnswer: "Equator"
-  },
-  {
-    id: 42,
-    subject: "S.st",
-    question: "Which continent is the largest by land area?",
-    options: ["Africa", "Asia", "Europe", "North America"],
-    correctAnswer: "Asia"
-  },
-  {
-    id: 43,
-    subject: "S.st",
-    question: "Where is the headquarters of the United Nations (UN) located?",
-    options: ["London", "Geneva", "New York", "Paris"],
-    correctAnswer: "New York"
-  },
-  {
-    id: 44,
-    subject: "S.st",
-    question: "Which is the tallest mountain peak in the world?",
-    options: ["K2", "Mount Everest", "Nanga Parbat", "Makalu"],
-    correctAnswer: "Mount Everest"
-  },
-  {
-    id: 45,
-    subject: "S.st",
-    question: "Which country is the largest in the world by land area?",
-    options: ["Canada", "China", "Russia", "United States"],
-    correctAnswer: "Russia"
-  },
+  // // --- S.ST / SOCIAL STUDIES (37-45) ---
+  // {
+  //   id: 37,
+  //   subject: "S.st",
+  //   question: "How many continents are there in the world?",
+  //   options: ["5", "6", "7", "8"],
+  //   correctAnswer: "7"
+  // },
+  // {
+  //   id: 38,
+  //   subject: "S.st",
+  //   question: "Which is the largest ocean on Earth?",
+  //   options: ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+  //   correctAnswer: "Pacific Ocean"
+  // },
+  // {
+  //   id: 39,
+  //   subject: "S.st",
+  //   question: "Which is the longest river in the world?",
+  //   options: ["Amazon River", "Nile River", "Indus River", "Yangtze River"],
+  //   correctAnswer: "Nile River"
+  // },
+  // {
+  //   id: 40,
+  //   subject: "S.st",
+  //   question: "Which is the largest desert in the world?",
+  //   options: ["Gobi Desert", "Sahara Desert", "Thar Desert", "Arabian Desert"],
+  //   correctAnswer: "Sahara Desert"
+  // },
+  // {
+  //   id: 41,
+  //   subject: "S.st",
+  //   question: "What is the imaginary line dividing Earth into Northern and Southern Hemispheres?",
+  //   options: ["Prime Meridian", "Tropic of Cancer", "Equator", "Arctic Circle"],
+  //   correctAnswer: "Equator"
+  // },
+  // {
+  //   id: 42,
+  //   subject: "S.st",
+  //   question: "Which continent is the largest by land area?",
+  //   options: ["Africa", "Asia", "Europe", "North America"],
+  //   correctAnswer: "Asia"
+  // },
+  // {
+  //   id: 43,
+  //   subject: "S.st",
+  //   question: "Where is the headquarters of the United Nations (UN) located?",
+  //   options: ["London", "Geneva", "New York", "Paris"],
+  //   correctAnswer: "New York"
+  // },
+  // {
+  //   id: 44,
+  //   subject: "S.st",
+  //   question: "Which is the tallest mountain peak in the world?",
+  //   options: ["K2", "Mount Everest", "Nanga Parbat", "Makalu"],
+  //   correctAnswer: "Mount Everest"
+  // },
+  // {
+  //   id: 45,
+  //   subject: "S.st",
+  //   question: "Which country is the largest in the world by land area?",
+  //   options: ["Canada", "China", "Russia", "United States"],
+  //   correctAnswer: "Russia"
+  // },
 
-  // --- P.ST / PAKISTAN STUDIES (46-54) ---
-  {
-    id: 46,
-    subject: "P.st",
-    question: "When did Pakistan come into being?",
-    options: ["14 August 1947", "15 August 1947", "23 March 1940", "11 September 1948"],
-    correctAnswer: "14 August 1947"
-  },
-  {
-    id: 47,
-    subject: "P.st",
-    question: "Who was the first Governor-General of Pakistan?",
-    options: ["Liaquat Ali Khan", "Quaid-e-Azam Muhammad Ali Jinnah", "Allama Iqbal", "Khawaja Nazimuddin"],
-    correctAnswer: "Quaid-e-Azam Muhammad Ali Jinnah"
-  },
-  {
-    id: 48,
-    subject: "P.st",
-    question: "Who wrote the national anthem of Pakistan?",
-    options: ["Allama Iqbal", "Hafeez Jullundhri", "Faiz Ahmed Faiz", "Josh Malihabadi"],
-    correctAnswer: "Hafeez Jullundhri"
-  },
-  {
-    id: 49,
-    subject: "P.st",
-    question: "What is the capital city of Pakistan?",
-    options: ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
-    correctAnswer: "Islamabad"
-  },
-  {
-    id: 50,
-    subject: "P.st",
-    question: "Which is the highest mountain peak in Pakistan?",
-    options: ["Nanga Parbat", "Tirich Mir", "K2", "Broad Peak"],
-    correctAnswer: "K2"
-  }
+  // // --- P.ST / PAKISTAN STUDIES (46-54) ---
+  // {
+  //   id: 46,
+  //   subject: "P.st",
+  //   question: "When did Pakistan come into being?",
+  //   options: ["14 August 1947", "15 August 1947", "23 March 1940", "11 September 1948"],
+  //   correctAnswer: "14 August 1947"
+  // },
+  // {
+  //   id: 47,
+  //   subject: "P.st",
+  //   question: "Who was the first Governor-General of Pakistan?",
+  //   options: ["Liaquat Ali Khan", "Quaid-e-Azam Muhammad Ali Jinnah", "Allama Iqbal", "Khawaja Nazimuddin"],
+  //   correctAnswer: "Quaid-e-Azam Muhammad Ali Jinnah"
+  // },
+  // {
+  //   id: 48,
+  //   subject: "P.st",
+  //   question: "Who wrote the national anthem of Pakistan?",
+  //   options: ["Allama Iqbal", "Hafeez Jullundhri", "Faiz Ahmed Faiz", "Josh Malihabadi"],
+  //   correctAnswer: "Hafeez Jullundhri"
+  // },
+  // {
+  //   id: 49,
+  //   subject: "P.st",
+  //   question: "What is the capital city of Pakistan?",
+  //   options: ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+  //   correctAnswer: "Islamabad"
+  // },
+  // {
+  //   id: 50,
+  //   subject: "P.st",
+  //   question: "Which is the highest mountain peak in Pakistan?",
+  //   options: ["Nanga Parbat", "Tirich Mir", "K2", "Broad Peak"],
+  //   correctAnswer: "K2"
+  // }
 ];
 
 var indexNumber=0
